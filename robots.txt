@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: Ganti domain pada baris Sitemap saat website sudah dipublish
+Sitemap: https://astradaihatsu-id.github.io/tes1/sitemap.xml
